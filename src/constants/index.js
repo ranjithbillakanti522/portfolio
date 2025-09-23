@@ -77,6 +77,10 @@ import {
   SiTypescript,
   SiClaude,
   SiOracle,
+  SiSpring,
+  SiSpringboot,
+  SiAngular,
+  SiApachekafka,
 } from "react-icons/si";
 
 import { FaHardHat, FaRust } from "react-icons/fa";
@@ -265,9 +269,9 @@ export const skills = [
     title: "Programming Languages",
     items: [
       {
-        id: "pl-1",
-        icon: DiRuby,
-        name: "Ruby",
+        id: "pl-6",
+        icon: DiJava,
+        name: "Java",
       },
       {
         id: "pl-2",
@@ -278,26 +282,6 @@ export const skills = [
         id: "pl-3",
         icon: SiCplusplus,
         name: "C++",
-      },
-      {
-        id: "pl-4",
-        icon: FaGolang,
-        name: "Go",
-      },
-      {
-        id: "pl-5",
-        icon: FaRust,
-        name: "Rust",
-      },
-      {
-        id: "pl-6",
-        icon: DiJava,
-        name: "Java",
-      },
-      {
-        id: "pl-7",
-        icon: SiC,
-        name: "C",
       },
       {
         id: "pl-8",
@@ -315,6 +299,21 @@ export const skills = [
         name: "JavaScript",
       },
       {
+        id: "pl-4",
+        icon: FaGolang,
+        name: "Go",
+      },
+      {
+        id: "pl-5",
+        icon: FaRust,
+        name: "Rust",
+      },
+      {
+        id: "pl-7",
+        icon: SiC,
+        name: "C",
+      },
+      {
         id: "pl-11",
         icon: SiSolidity,
         name: "Solidity",
@@ -326,13 +325,18 @@ export const skills = [
     items: [
       {
         id: "f-1",
-        icon: SiDjango,
-        name: "Django",
+        icon: SiSpring,
+        name: "Spring",
+      },
+      {
+        id: "f-9",
+        icon: SiSpringboot,
+        name: "SpringBoot",
       },
       {
         id: "f-2",
-        icon: SiRubyonrails,
-        name: "Ruby on Rails",
+        icon: SiAngular,
+        name: "Angular",
       },
       {
         id: "f-3",
@@ -356,8 +360,8 @@ export const skills = [
       },
       {
         id: "f-7",
-        icon: SiGraphql,
-        name: "GraphQL",
+        icon: SiApachekafka,
+        name: "Kafka",
       },
       {
         id: "f-8",
@@ -431,7 +435,7 @@ export const experiences = [
     link: "",
     positions: [
       {
-        title: "UI/UX Developer",
+        title: "Senior Java FullStackDeveloper ",
         duration: " October 2023 – Present",
         content: [
           {
@@ -444,20 +448,20 @@ export const experiences = [
     ],
   },
   {
-    organisation: "Harman International ",
+    organisation: "Western Union, Austin, Tx",
     logo: averlon,
     link: "",
     positions: [
       {
-        title: "UI/UX Designer",
-        duration: "March 2022 – July 2023",
+        title: "Java FullStackDeveloper",
+        duration: "Aug 2020  to Jan 2023",
         content: [
+          // {
+          //   text: "Project:AmdocsOSS",
+          //   link: "",
+          // },
           {
-            text: "Project:AmdocsOSS",
-            link: "",
-          },
-          {
-            text: "Contributed to the redesign and enhancement of Amdocs OSS modules to improve user experience in telecom order fulfillment and resource provisioning. Focused on building intuitive, accessible, and scalable user interfaces to streamline workflows for service delivery teams.",
+            text: "I worked at Western Union, a financial services company, on their Global Transaction platform. This innovative platform was developed to enhance the speed, reliability, and security of money transfers across global Western Union bank accounts. The system supports various financial transactions, including ACH, overdrafts, bill payments, and instant funding, tailored to user preferences for both speed and cost-effectiveness.",
             link: "",
           },
         ],
@@ -465,13 +469,34 @@ export const experiences = [
     ],
   },
   {
-    organisation: "Tata Consultancy Services (TCS), Hyderabad, India",
+    organisation: "American Eagle Outfitters, New York, NY",
+    logo: averlon,
+    link: "",
+    positions: [
+      {
+        title: "Java FullStackDeveloper",
+        duration: "April 2018 to July 2020",
+        content: [
+          // {
+          //   text: "Project:AmdocsOSS",
+          //   link: "",
+          // },
+          {
+            text: "I contributed to the modernization of the company’s Omni-Channel E-Commerce Platform, which served millions of customers through both online and in-store shopping channels. The initiative focused on building a scalable microservices-based system to improve real-time inventory visibility, seamless order fulfillment, loyalty integration, and personalized shopping experiences.",
+            link: "",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    organisation: " Pramati Technologies Pvt Ltd - Hyderabad",
     logo: iris,
     link: "",
     positions: [
       {
-        title: "UI/UX Designer",
-        duration: "May 2018 – March 2022",
+        title: "Java Developer",
+        duration: " June 2016 to March 2018",
         content: [
           {
             text: "Project: Integrated Port Operating System (IPOS)",
@@ -1012,7 +1037,7 @@ export const aboutMe = {
   tagLine:
     "Currently Working At Cigna Health as A UI/UX Developer",
   intro:
-    "Competitive UI/UX professional with 7+ years of experience in designing and delivering user-centered applications with expertise in wireframes, prototypes, low/high-fidelity mockups, and user flows that align with business and accessibility requirements.",
+    "Java Full Stack Developer with 9+ years of experience building secure, scalable enterprise applications.Expert in Java, Spring Boot, Hibernate, RESTful APIs, and microservices architecture.Skilled in Angular, React, and modern UI frameworks for seamless front-end experiences.Proficient in cloud platforms (AWS/GCP), Docker, Kubernetes, CI/CD, and database optimization.",
 };
 
 // The maximum number of PRs to be displayed in the Open Source Contributions section.
